@@ -10,13 +10,16 @@
 </div>
 <hr/>
 💫 About Me:
-👋 สวัสดีครับ! ผม ออม (Jedsada Chimnok) นักศึกษาชั้นปีที่ 4 สาขาวิทยาการคอมพิวเตอร์ มรภ.สวนสุนันทา
-🌱 สนใจเป็นพิเศษด้าน: Mobile/Web Development
-🎮 งานอดิเรก:  MLBB,LINE Rangers และแฟนบอลตัวยงของ **Chelsea 🔵**
-🥅 เป้าหมาย: พัฒนาซอฟต์แวร์ที่มีคุณภาพและสร้างประสบการณ์ที่ดีให้ผู้ใช้งาน
+
+👋 Hi there! I'm Omsin(Jedsada Chimnok), a fourth-year Computer Science student at Suan Sunandha Rajabhat University.
+🔭 Currently working on: Frontend developer 
+🌱 Passionate about: Building scalable applications and exploring new technologies.
+🎮 Hobbies: Playing MLBB,LINE Rangers, and I'm a huge fan of Chelsea FC 🔵
+🥅 Goal: To develop high-quality software that delivers exceptional user experiences.
+⚡ Fun fact: I love solving complex problems and turning ideas into reality through code.
 ---
- 💻 Tech Stack:
- 🛠 Languages & Core
+💻 Tech Stack:
+🛠 Languages & Core
 <p>
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />

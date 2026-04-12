@@ -1,6 +1,6 @@
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=auto&height=200&section=header&text=Jedsada%20Chimnok&fontSize=70&animation=fadeIn" />
-  ### ⚡ "Fourth-year Computer Science student & Passionate Developer"
+
   <p align="center">
     <img src="https://komarev.com/ghpvc/?username=JedJedX&style=flat-square&color=blue&label=PROFILE+VIEWS" alt="Profile views" />
   </p>

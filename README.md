@@ -1,9 +1,6 @@
 <div align="center">
     <h1>Hello World! I'm JedJedX 👋</h1>
     <p>
-        <a href="https://yourwebsite.com" target="_blank">
-            <img src="https://img.shields.io/badge/Website-yourwebsite.com-blue?style=for-the-badge&logo=About.me&logoColor=white" alt="Website"/>
-        </a>
         <a href="mailto:youremail@example.com">
             <img src="https://img.shields.io/badge/Email-youremail@example.com-red?style=for-the-badge&logo=mail&logoColor=white" alt="Email"/>
         </a>

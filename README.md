@@ -10,12 +10,12 @@
 </div>
 <hr/>
 💫 About Me:
-👋 Hi there! I'm Omsin(Jedsada Chimnok), a fourth-year Computer Science student at Suan Sunandha Rajabhat University.
-🔭 Currently working on: Frontend developer 
-🌱 Passionate about: Building scalable applications and exploring new technologies.
-🎮 Hobbies: Playing MLBB,LINE Rangers, and I'm a huge fan of Chelsea FC 🔵
-🥅 Goal: To develop high-quality software that delivers exceptional user experiences.
-⚡ Fun fact: I love solving complex problems and turning ideas into reality through code.
+👋 Hi there! I'm Omsin(Jedsada Chimnok), a fourth-year Computer Science student at Suan Sunandha Rajabhat University.<br/>
+🔭 Currently working on: Frontend developer <br/>
+🌱 Passionate about: Building scalable applications and exploring new technologies.<br/>
+🎮 Hobbies: Playing MLBB,LINE Rangers, and I'm a huge fan of Chelsea FC 🔵<br/>
+🥅 Goal: To develop high-quality software that delivers exceptional user experiences.<br/>
+⚡ Fun fact: I love solving complex problems and turning ideas into reality through code.<br/>
 💻 Tech Stack:
 🛠 Languages & Core
 <p>
